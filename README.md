@@ -13,7 +13,7 @@
 
 <br>
 
-**[✨ View the live story](https://jazzy-pie-c29ff9.netlify.app/storitelling-eng/)**
+**[View the live story](https://jazzy-pie-c29ff9.netlify.app/storitelling-eng/)**
 
 </div>
 
