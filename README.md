@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎮 Women in Competitive Gaming in Latin America
+# Women in Competitive Gaming in Latin America
 ### A scroll-based data story
 
 <img src="https://img.shields.io/badge/Data_Storytelling-B784C9?style=for-the-badge" />
