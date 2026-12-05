@@ -113,5 +113,3 @@ Final project for the **Storytelling** course, M.Sc. in Information Technologies
 Made by 💜 **[Maria Jose Ospina](https://github.com/naksu707)** 💜
 
 </div>
-
-
